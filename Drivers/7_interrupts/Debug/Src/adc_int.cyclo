@@ -1,0 +1,4 @@
+C:/Users/Administrator/Desktop/BSP/Chip Headers/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	2
+../Src/adc_int.c:3:6:adc_int_init	1
+../Src/adc_int.c:14:6:adc_start_conversion	1
+../Src/adc_int.c:19:5:adc_read	2

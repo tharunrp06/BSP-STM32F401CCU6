@@ -1,0 +1,4 @@
+../Src/timers.c:3:6:tim1_1hz_init	4	static
+../Src/timers.c:11:6:tim2_pa0_output_compare	4	static
+../Src/timers.c:28:6:tim3_pa6_input_capture	4	static
+../Src/timers.c:41:6:tim2_pwm	4	static

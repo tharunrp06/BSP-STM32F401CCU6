@@ -1,0 +1,5 @@
+../Src/spi.c:3:6:spi1_init	1
+../Src/spi.c:15:6:spi1_write	5
+../Src/spi.c:29:6:spi1_read	3
+../Src/spi.c:37:6:spi1_cs_enable	1
+../Src/spi.c:41:6:spi1_cs_disable	1

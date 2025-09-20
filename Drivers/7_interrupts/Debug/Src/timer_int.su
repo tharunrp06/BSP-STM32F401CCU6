@@ -1,0 +1,6 @@
+C:/Users/Administrator/Desktop/BSP/Chip Headers/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	16	static,ignoring_inline_asm
+../Src/timer_int.c:3:6:tim1_1hz_init	4	static
+../Src/timer_int.c:11:6:tim2_pa0_output_compare	4	static
+../Src/timer_int.c:28:6:tim3_pa6_input_capture	4	static
+../Src/timer_int.c:41:6:tim2_pwm	4	static
+../Src/timer_int.c:58:6:tim2_2hz_init	8	static

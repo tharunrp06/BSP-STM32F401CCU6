@@ -1,0 +1,9 @@
+C:/Users/Administrator/Desktop/BSP/Chip Headers/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	16	static,ignoring_inline_asm
+../Src/uart.c:6:5:__io_putchar	16	static
+../Src/uart.c:11:5:__io_getchar	8	static
+../Src/uart.c:15:6:dma1_stream6_ch4_uart2_tx	24	static
+../Src/uart.c:38:6:uart2_init	8	static
+../Src/uart.c:50:6:uart2_write	16	static
+../Src/uart.c:55:5:uart2_read	4	static
+../Src/uart.c:60:6:set_uart2_baud	16	static
+../Src/uart.c:64:5:compute_uart2_baud	16	static
